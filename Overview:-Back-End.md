@@ -47,3 +47,8 @@ Players are managed with the `PlayersTable` class in `src/server/storage/players
 
 Nope - just a few in-memory objects.
 https://github.com/JoshuaKGoldberg/intern-assassins/issues/6
+
+### Socket.IO
+
+The `Server` class contains `sockets` member that emits events received from its `api` member.
+The `Api` class fires report callbacks for activity in its members.

@@ -1,1 +1,1 @@
-Welcome to the intern-assassins wiki!
+Contact Josh (@jogol) for info.

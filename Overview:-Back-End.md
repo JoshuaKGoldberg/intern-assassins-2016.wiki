@@ -26,7 +26,7 @@ See `src/server/server.ts`'s constructor.
 
 The server API is routed under the `/api/*` path by methods in the Api class, defined in `src/server/api.ts`.
 
-Traditional storage (`/api/kills`, `/api/players`) is managed by subclasses of the `StorageTable` class defined in `src/server/storage/storagetable.ts`.
+Traditional storage (`/api/kills`, `/api/users`) is managed by subclasses of the `StorageTable` class defined in `src/server/storage/storagetable.ts`.
 The class is templated across the data type stored and provides overrideable handlers for `GET`, `DELETE`, `POST`, and `PUT` requests.
 This will typically be a templated `IReport` as defined in `src/shared/actions.ts`, which stores details on a record's creation.
 
@@ -41,7 +41,7 @@ Kills are managed with the `KillClaimsTable` class in `src/server/storage/killcl
 
 #### `/api/user`, `/api/users`
 
-Players are managed with the `UserTable` class in `src/server/storage/usertable.ts` and the `UsersTable` class in `src/server/storage/userstable.ts`.
+Users are managed with the `UserTable` class in `src/server/storage/usertable.ts` and the `UsersTable` class in `src/server/storage/userstable.ts`.
 `UserTable` (singular) performs operations for a single user; `UsersTable` (plural) performs operations for multiple.
 
 ### Database?

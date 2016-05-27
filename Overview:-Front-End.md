@@ -32,6 +32,11 @@ The activity bar renders any messages received from socket.io, which are state i
 
 The profile renders the user's information and action buttons. 
 
+#### `<AppAdmin />`
+
+Administrator users will see an admin page instead.
+This has a table of all user information (more to be added).
+
 ### Security
 
 Note that there is ***no security*** in this application.

@@ -39,9 +39,10 @@ Request bodies should contain all members of the `ICredentials` interface define
 
 Kills are managed with the `KillClaimsTable` class in `src/server/storage/killclaimstable.ts`.
 
-#### `/api/players`
+#### `/api/user`, `/api/users`
 
-Players are managed with the `PlayersTable` class in `src/server/storage/playerstable.ts`.
+Players are managed with the `UserTable` class in `src/server/storage/usertable.ts` and the `UsersTable` class in `src/server/storage/userstable.ts`.
+`UserTable` (singular) performs operations for a single user; `UsersTable` (plural) performs operations for multiple.
 
 ### Database?
 

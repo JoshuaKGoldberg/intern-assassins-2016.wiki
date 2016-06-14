@@ -26,9 +26,9 @@ See `src/server/server.ts`'s constructor.
 
 The server API is routed under the `/api/*` path by methods in the Api class, defined in `src/server/api.ts`.
 
-Traditional storage (`/api/kills`, `/api/users`) is managed by subclasses of the `StorageTable` class defined in `src/server/storage/storagetable.ts`.
-The class is templated across the data type stored and provides overrideable handlers for `GET`, `DELETE`, `POST`, and `PUT` requests.
-This will typically be a templated `IReport` as defined in `src/shared/actions.ts`, which stores details on a record's creation.
+Traditional storage (`/api/kills`, `/api/users`, etc.) is managed by subclasses of the `Endpoint` class defined in `src/server/storage/endpoint.ts`.
+The class is templated across the data type stored and provides overrideable handlers for `DELETE, `GET`, `POST`, and `PUT` requests.
+
 
 #### `/api/login`
 
@@ -37,17 +37,16 @@ Request bodies should contain all members of the `ICredentials` interface define
 
 #### `/api/kills`
 
-Kills are managed with the `KillClaimsTable` class in `src/server/storage/killclaimstable.ts`.
+Kills are managed with the `KillClaimsEndpoint` class in `src/server/storage/killclaimsendpoint.ts`.
 
 #### `/api/user`, `/api/users`
 
-Users are managed with the `UserTable` class in `src/server/storage/usertable.ts` and the `UsersTable` class in `src/server/storage/userstable.ts`.
-`UserTable` (singular) performs operations for a single user; `UsersTable` (plural) performs operations for multiple.
+Users are managed with the `UserEndpoint` class in `src/server/storage/userendpoint.ts` and the `UsersEndpoint` class in `src/server/storage/usersendpoint.ts`.
+`UserEndpoint` (singular) performs operations for the requesting user (retrieving their info); `UsersEndpoint` (plural) performs operations for users in general.
 
-### Database?
+### Database
 
-Nope - just a few in-memory objects.
-https://github.com/JoshuaKGoldberg/intern-assassins/issues/6
+MongoDB. See `src/server/database.ts`.
 
 ### Socket.IO
 

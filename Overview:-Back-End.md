@@ -2,6 +2,7 @@ The back end for intern-assassins is defined as everything under src/server, alo
 
 ### Technology
 
+* **Cucumber** - Runs [.feature](https://github.com/cucumber/cucumber/wiki/Gherkin)-based integration tests.
 * **NPM** - Package manager for Node.js.
     * `body-parser` - `express` middleware for parsing request bodies as JSON.
     * `express` - NPM module for creating a simple web server.

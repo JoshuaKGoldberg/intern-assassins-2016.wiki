@@ -25,6 +25,8 @@ See `src/server/server.ts`'s constructor.
 
 ### API
 
+*These were refactored recently. Ping @jogol for help. The following information is outdated.*
+
 The server API is routed under the `/api/*` path by methods in the Api class, defined in `src/server/api.ts`.
 
 Traditional storage (`/api/kills`, `/api/users`, etc.) is managed by subclasses of the `Endpoint` class defined in `src/server/storage/endpoint.ts`.

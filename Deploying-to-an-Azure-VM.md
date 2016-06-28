@@ -2,6 +2,7 @@ These steps were done on a Windows Server 2012 VM in Azure.
 
 ## Prerequisite Installs
 Follow the steps in README.md for setting up MongoDB and friends.
+Install:
 * Google Chrome
 * Visual Studio Code
 * Git for Windows

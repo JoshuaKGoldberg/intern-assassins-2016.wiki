@@ -19,6 +19,9 @@ These steps are a superset of what's in README.md.
   * Copy `assassins.default.json` to `assassins.json`. Get production-ready contents of that file from @jogol.
   * `node src\main` to run
 
+## IIS
+Under Server Manager, go to Manage > Add Roles and Features, and add the Web Server (IIS) features.
+
 ## Ports
 Windows Firewall will block incoming connections on the ports this uses, specified in `assassins.json`.
 * Go to Windows Firewall > Advanced settings (left column)
